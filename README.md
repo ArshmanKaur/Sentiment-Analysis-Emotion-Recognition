@@ -69,7 +69,7 @@ Key Features
 - Decision Tree
 - Random Forest
 
-## Model Performance
+ Model Performance
 
 | Model | Sentiment Accuracy | Emotion Accuracy |
 |---|---:|---:|
