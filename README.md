@@ -3,7 +3,6 @@ Sentiment Analysis & Emotion Recognition from Text
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/arshia1425/Sentiment-Analysis-Emotion-Recognition/blob/main/Sentiment_Tweets.ipynb)
 
 Project Overview
-
 An AI/ML-based system designed to automatically identify sentiments and emotions from textual data using Natural Language Processing (NLP), Machine Learning, Ensemble Learning, and Deep Learning.The project analyzes customer opinions and emotional expressions from Dell-related tweets.
 
 Key Features
