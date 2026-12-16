@@ -58,7 +58,7 @@ Key Features
 10. Best Model Selection
 11. Custom Text Prediction
 
-## Machine Learning Algorithms
+Machine Learning Algorithms
 
 - Logistic Regression
 - Naive Bayes
